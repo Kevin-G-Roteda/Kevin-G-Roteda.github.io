@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kevin Roteda | Web Developer Portfolio</title>
+<meta name="description" content="My Portfolio: skills, projects, and contact details for a student web developer.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main-content">Skip to main content</a>
+<header class="site-header">
+  <div class="bar">
+    <a class="brand" href="#home">Kevin Roteda-Briceno</a>
+    <button id="theme-btn" type="button" aria-pressed="false">Dark mode</button>
+    <button id="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+  </div>
+  <nav id="site-nav" aria-label="Main">
+    <ul>
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About Me</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+<main id="main-content">
+  <section id="home" class="hero">
+    <div>
+      <h1>Hello, I am Kevin Roteda. I built clear and accessible websites.</h1>
+      <p>Student developer at Florida Internationl University who is learning to turn ideas into fast pages that work for everyone.</p>
+      <a class="btn" href="#projects">See my projects</a>
+    </div>
+    <img src="images/profile.jpg" width="400" height="400" alt="Portrait of Your Name smiling at the camera">
+  </section>
+
+  <section id="about">
+    <h2>About Me</h2>
+    <p>I am an Information Technology major, and in my most recent semester I have studied: Professional writing, Java, Web Design, and Discrete Mathematics. In Web design, I enjoy layout, accessibility, and making small tools that solve real problems.</p>
+    <p>Goal: a junior backend-end developer role where I can keep learning and manage/improve networks or architect networks.</p>
+  </section>
+
+  <section id="skills">
+    <h2>Skills</h2>
+    <div class="table-wrap" tabindex="0" role="region" aria-label="Skills table">
+      <table>
+        <caption>Technical skills and my current level</caption>
+        <thead><tr><th scope="col">Skill</th><th scope="col">Level</th><th scope="col">Where I used it</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">HTML5</th><td>Amauteur</td><td>All projects</td></tr>
+          <tr><th scope="row">Amazon Web Services</th><td>Intermediate</td><td>Personal, Capstone, and event projects.</td></tr>
+          <tr><th scope="row">JavaScript/Java/Phython</th><td>Intermediate</td><td>All projects</td></tr>
+          <tr><th scope="row">Git and GitHub</th><td>Intermediate</td><td>All projects</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section id="projects">
+    <h2>Projects</h2>
+    <div id="gallery" class="grid"></div>
+    <button id="json-btn" type="button" class="btn alt" aria-expanded="false" aria-controls="json-out">Show project data (JSON)</button>
+    <pre id="json-out" hidden></pre>
+  </section>
+
+  <section id="contact">
+    <h2>Contact</h2>
+    <form id="contact-form" novalidate>
+      <div class="field">
+        <label for="name">Name</label>
+        <input id="name" name="name" type="text" required minlength="2" maxlength="60" autocomplete="name" aria-describedby="name-err">
+        <p class="err" id="name-err" role="alert"></p>
+      </div>
+      <div class="field">
+        <label for="email">Email</label>
+        <input id="email" name="email" type="email" required autocomplete="email" aria-describedby="email-err">
+        <p class="err" id="email-err" role="alert"></p>
+      </div>
+      <div class="field">
+        <label for="topic">Topic</label>
+        <select id="topic" name="topic" required aria-describedby="topic-err">
+          <option value="">Choose a topic</option>
+          <option>Job opportunity</option>
+          <option>Project collaboration</option>
+          <option>Feedback</option>
+        </select>
+        <p class="err" id="topic-err" role="alert"></p>
+      </div>
+      <fieldset>
+        <legend>Preferred reply method</legend>
+        <label class="inline"><input type="radio" name="reply" value="email" checked> Email</label>
+        <label class="inline"><input type="radio" name="reply" value="phone"> Phone</label>
+      </fieldset>
+      <div class="field">
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="5" required minlength="10" maxlength="500" aria-describedby="message-err"></textarea>
+        <p class="err" id="message-err" role="alert"></p>
+      </div>
+      <label class="inline"><input type="checkbox" id="agree" name="agree" required aria-describedby="agree-err"> I agree to be contacted about this message</label>
+      <p class="err" id="agree-err" role="alert"></p>
+      <button class="btn" type="submit">Send message</button>
+      <p id="form-status" role="status"></p>
+    </form>
+  </section>
+</main>
+<footer><p>&copy; 2026 Kevin Roteda. Built with HTML, CSS, and JavaScript, use of Claude for debugging and understanding of functions.</p></footer>
+<script src="script.js"></script>
+</body>
+</html>
